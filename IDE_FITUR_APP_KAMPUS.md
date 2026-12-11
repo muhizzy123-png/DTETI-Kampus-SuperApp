@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+Nama Fitur: Lahan Parkir Virtual DTETI
+Deskripsi Singkat: Fitur ini memungkinkan mahasiswa untuk mendapatkan lahan parkir secara virtual apabila lahan parkir actual sudah penuh
+Target Pengguna Utama: Civitas DTETI UGM
+Value Proposition: Memungkinkan parkir kendaraan secara virtual sebagai antisipasi jika parkiran DTETI penuh
+Diajukan oleh: 537712
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
